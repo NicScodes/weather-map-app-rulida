@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather & Map App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Weather & Map Explorer</h1>
+        
+        <div class="search-box">
+            <input type="text" id="cityInput" placeholder="Enter city name (e.g., Davao)">
+            <button id="searchBtn">Search</button>
+        </div>
+
+        <div id="errorField" class="error-msg"></div>
+
+        <div class="content">
+            <div id="weatherResult" class="card">
+                <h3>Weather Details</h3>
+                <p id="cityName">City: --</p>
+                <p id="temp">Temperature: --</p>
+                <p id="desc">Description: --</p>
+            </div>
+
+            <div id="map"></div>
+        </div>
+    </div>
+
+    <script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyDC7jJfgpwDI4SU8CmxD3OUsgIJ_OXpnl8"></script>
+    <script src="script.js"></script>
+</body>
+</html>
